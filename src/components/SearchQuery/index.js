@@ -71,5 +71,4 @@ const SearchQuery = () => {
     </SearchMoviesContext.Consumer>
   )
 }
-
 export default SearchQuery

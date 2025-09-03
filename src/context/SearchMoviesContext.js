@@ -1,4 +1,3 @@
-
 import {createContext} from 'react'
 
 const SearchMoviesContext = createContext({
